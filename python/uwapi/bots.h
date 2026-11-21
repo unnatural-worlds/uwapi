@@ -9,7 +9,7 @@ typedef int32_t sint32;
 typedef uint64_t uint64;
 typedef int64_t sint64;
 
-static const uint32 UW_VERSION = 81;
+static const uint32 UW_VERSION = 82;
 static const uint32 UW_GameTicksPerSecond = 20;
 
 typedef struct UwIds
@@ -409,6 +409,7 @@ typedef enum UwForceStateFlags
 	UwForceStateFlags_AlliedViteal = 1 << 4,
 	UwForceStateFlags_Neutral = 1 << 5,
 	UwForceStateFlags_Hidden = 1 << 6,
+	UwForceStateFlags_UnitCapLimit = 1 << 7,
 } UwForceStateFlags;
 typedef struct UwForceComponent
 {
@@ -449,6 +450,7 @@ typedef struct UwDiplomacyProposalComponent
 bool uwFetchDiplomacyProposalComponent(UwEntityPtr entity, UwDiplomacyProposalComponent *data);
 typedef struct UwGameConfig
 {
+	uint32 unitsCapacity;
 	bool assassination;
 	bool diplomacy;
 	bool fogOfWar;

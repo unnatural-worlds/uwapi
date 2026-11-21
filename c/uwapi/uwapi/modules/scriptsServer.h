@@ -49,8 +49,10 @@ extern "C"
 	UNNATURAL_API uint32 uwCreateAiPlayer(const char *name);
 	UNNATURAL_API void uwSetPlayerAiConfig(uint32 player, const UwPlayerAiConfigComponent *config);
 	UNNATURAL_API void uwSetPlayerForce(uint32 player, uint32 force);
-	UNNATURAL_API void uwPlayerCamera(uint32 player, uint32 tileIndex, bool resetToDefaultZoomAndOrientation, float duration, float smooth); // use -1 to send to all players, use NaN for default values
-	UNNATURAL_API void uwPlayerCameraPosition(uint32 player, uint32 tileIndex, float yaw, float pitch, float eyeDistance, float duration, float smooth); // use -1 to send to all players, use NaN for default values
+	UNNATURAL_API void uwPlayerCameraMarker(uint32 player, const char *cameraMarker); // use -1 to send to all players
+	UNNATURAL_API void uwPlayerCameraMarkerOverride(uint32 player, const char *cameraMarker, float duration, float smooth); // use -1 to send to all players
+	UNNATURAL_API void uwPlayerCameraTileDefault(uint32 player, uint32 tileIndex, bool resetToDefaultZoomAndOrientation, float duration, float smooth); // use -1 to send to all players, use NaN for default values
+	UNNATURAL_API void uwPlayerCameraTileExplicit(uint32 player, uint32 tileIndex, float yaw, float pitch, float eyeDistance, float duration, float smooth); // use -1 to send to all players, use NaN for default values
 	UNNATURAL_API void uwPlayerCameraTransform(uint32 player, const float targetPosition[3], const float eyePosition[3], const float eyeUp[3], float duration, float smooth); // use -1 to send to all players, use NaN for default values
 	UNNATURAL_API void uwPlayerDialogue(uint32 player, uint32 avatarId, uint32 voicelineId, uint32 translatedNameId, uint32 translatedTextId, const char *param); // use -1 to send to all players, use 0 for no avatar/voice/name/text, use nullptr for no param
 	UNNATURAL_API void uwPlayerDialogueKeybind(uint32 player, uint32 avatarId, uint32 voicelineId, uint32 translatedNameId, uint32 translatedTextId, const char *keybind);

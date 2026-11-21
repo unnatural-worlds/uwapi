@@ -12,6 +12,7 @@ extern "C"
 
 	typedef struct UwGameConfig
 	{
+		uint32 unitsCapacity;
 		bool assassination;
 		bool diplomacy;
 		bool fogOfWar;

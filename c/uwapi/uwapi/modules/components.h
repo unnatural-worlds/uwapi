@@ -198,6 +198,7 @@ extern "C"
 		UwForceStateFlags_AlliedViteal = 1 << 4,
 		UwForceStateFlags_Neutral = 1 << 5,
 		UwForceStateFlags_Hidden = 1 << 6,
+		UwForceStateFlags_UnitCapLimit = 1 << 7,
 	} UwForceStateFlags;
 	typedef struct UwForceComponent
 	{

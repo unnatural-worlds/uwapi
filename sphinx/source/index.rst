@@ -11,9 +11,10 @@ Index
 	maps/index
 	mods/index
 	bots/index
+	scripts/index
+	code/index
 	assets/index
 	prototypes/index
-	code/index
 
 Useful Links
 ------------

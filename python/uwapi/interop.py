@@ -116,6 +116,7 @@ class UwForceStateFlags(IntFlag):
     AlliedViteal = 1 << 4
     Neutral = 1 << 5
     Hidden = 1 << 6
+    UnitCapLimit = 1 << 7
 
 class UwGameStateEnum(Enum):
     Nothing = 0
@@ -341,6 +342,7 @@ class UwDiplomacyProposalComponent:
 
 @dataclass
 class UwGameConfig:
+    unitsCapacity: int
     assassination: bool
     diplomacy: bool
     fogOfWar: bool
@@ -1405,10 +1407,11 @@ class Interop:
         return UwDiplomacyProposalComponent(int(val.offeror), int(val.offeree), UwForeignPolicyEnum(val.proposal))
 
     def _UwGameConfig_ctopy(self, val) -> UwGameConfig:
-        return UwGameConfig(bool(val.assassination), bool(val.diplomacy), bool(val.fogOfWar), bool(val.secrets), bool(val.automaticColors), bool(val.lockedSpeed), bool(val.cheats))
+        return UwGameConfig(int(val.unitsCapacity), bool(val.assassination), bool(val.diplomacy), bool(val.fogOfWar), bool(val.secrets), bool(val.automaticColors), bool(val.lockedSpeed), bool(val.cheats))
 
     def _UwGameConfig_pytoc(self, val: UwGameConfig):
         r = self._ffi.new("UwGameConfig *")
+        r.unitsCapacity = val.unitsCapacity
         r.assassination = val.assassination
         r.diplomacy = val.diplomacy
         r.fogOfWar = val.fogOfWar

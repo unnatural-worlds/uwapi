@@ -13,6 +13,8 @@ Eg. for automated tournaments.
 It can manage players, and start the game when ready.
 Finally it can save the results of the match.
 
+Make sure to read :ref:`code <code/index:Code>` first, with generic information about programming for UW.
+
 .. toctree::
 	:maxdepth: 1
 

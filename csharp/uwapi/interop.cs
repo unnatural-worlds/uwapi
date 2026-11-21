@@ -337,7 +337,7 @@ namespace Unnatural
         [DllImport(LibName, CallingConvention = CallingConvention.Cdecl)]
         public static extern void uwCommandSelfDestruct(uint entityId);
 
-        public const uint UW_VERSION = 81;
+        public const uint UW_VERSION = 82;
         public const uint UW_GameTicksPerSecond = 20;
         [StructLayout(LayoutKind.Sequential)]
         public struct UwIds
@@ -675,6 +675,7 @@ namespace Unnatural
             AlliedViteal = 1 << 4,
             Neutral = 1 << 5,
             Hidden = 1 << 6,
+            UnitCapLimit = 1 << 7,
         }
 
         [StructLayout(LayoutKind.Sequential)]
@@ -737,6 +738,7 @@ namespace Unnatural
         [StructLayout(LayoutKind.Sequential)]
         public struct UwGameConfig
         {
+            public uint unitsCapacity;
             [MarshalAs(UnmanagedType.I1)]
             public bool assassination;
             [MarshalAs(UnmanagedType.I1)]
