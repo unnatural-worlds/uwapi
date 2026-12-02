@@ -3,10 +3,10 @@
   <head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Program State" href="programState.html"><link rel="prev" title="Code" href="index.html">
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Code" href="../code/index.html"><link rel="prev" title="Setup C++" href="setupCpp.html">
 
     <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
-        <title>Scripts - UW API documentation</title>
+        <title>Functions - UW API documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -174,7 +174,7 @@
           <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
         </button>
       </div>
-      <label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
         <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
       </label>
     </div>
@@ -201,9 +201,8 @@
 <li class="toctree-l1 has-children"><a class="reference internal" href="../maps/index.html">Maps</a><input aria-label="Toggle navigation of Maps" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../maps/editor.html">Editor</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../maps/generator.html">Generator</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../maps/scene.html">Scene</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../maps/collider.html">Collider</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../maps/navigation.html">Navigation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../maps/components.html">Components</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../maps/files.html">Files</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../mods/index.html">Mods</a></li>
@@ -216,7 +215,23 @@
 <li class="toctree-l2"><a class="reference internal" href="../bots/troubleshooting.html">Troubleshooting</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../assets/index.html">Assets</a><input aria-label="Toggle navigation of Assets" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Scripts</a><input aria-label="Toggle navigation of Scripts" checked="" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="wasm.html">Wasm</a></li>
+<li class="toctree-l2"><a class="reference internal" href="setupCpp.html">Setup C++</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Functions</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../code/index.html">Code</a><input aria-label="Toggle navigation of Code" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../code/programState.html">Program State</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../code/players.html">Players &amp; Forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../code/entities.html">Entities</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../code/map.html">Map</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../code/economy.html">Economy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../code/military.html">Military</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../code/callbacks.html">Callbacks</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../assets/index.html">Assets</a><input aria-label="Toggle navigation of Assets" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../assets/ini.html">Ini</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../assets/assets.html">Assets</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../assets/shader.html">Shader</a></li>
@@ -226,7 +241,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../assets/pack.html">Pack</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../prototypes/index.html">Prototypes</a><input aria-label="Toggle navigation of Prototypes" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../prototypes/index.html">Prototypes</a><input aria-label="Toggle navigation of Prototypes" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../prototypes/race.html">Race</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../prototypes/unit.html">Unit</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../prototypes/construction.html">Construction</a></li>
@@ -235,17 +250,6 @@
 <li class="toctree-l2"><a class="reference internal" href="../prototypes/upgrade.html">Upgrade</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../prototypes/tags.html">Tags</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../prototypes/particles.html">Particles</a></li>
-</ul>
-</li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Code</a><input aria-label="Toggle navigation of Code" checked="" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Scripts</a></li>
-<li class="toctree-l2"><a class="reference internal" href="programState.html">Program State</a></li>
-<li class="toctree-l2"><a class="reference internal" href="players.html">Players &amp; Forces</a></li>
-<li class="toctree-l2"><a class="reference internal" href="entities.html">Entities</a></li>
-<li class="toctree-l2"><a class="reference internal" href="map.html">Map</a></li>
-<li class="toctree-l2"><a class="reference internal" href="economy.html">Economy</a></li>
-<li class="toctree-l2"><a class="reference internal" href="military.html">Military</a></li>
-<li class="toctree-l2"><a class="reference internal" href="callbacks.html">Callbacks</a></li>
 </ul>
 </li>
 </ul>
@@ -268,7 +272,7 @@
         </a>
         <div class="content-icon-container">
           <div class="view-this-page">
-  <a class="muted-link" href="../_sources/code/scripts.rst.txt" title="View this page">
+  <a class="muted-link" href="../_sources/scripts/functions.rst.txt" title="View this page">
     <svg><use href="#svg-eye"></use></svg>
     <span class="visually-hidden">View this page</span>
   </a>
@@ -281,23 +285,116 @@
               <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
             </button>
           </div>
-          <label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
             <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
           </label>
         </div>
         <article role="main" id="furo-main-content">
-          <section id="scripts">
-<h1>Scripts<a class="headerlink" href="#scripts" title="Link to this heading">¶</a></h1>
-<p>Scripts are used as part of a map or mod.</p>
-<div class="admonition warning">
-<p class="admonition-title">Warning</p>
-<p>Making scripts is not yet fully supported.</p>
-</div>
-<p>Scripts are executed within the server.
-They have access to all data within the game, and may modify all data.</p>
-<p>Scripts can be written in any language that can be compiled into <a class="reference external" href="https://en.wikipedia.org/wiki/WebAssembly">WASM</a>.</p>
-<p>The uwapi repository provides c/c++ headers for scripts.
-If you want to use another language, you will need to specify all the imported functions and structures yourself.</p>
+          <section id="functions">
+<h1>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h1>
+<p>Functionality available only in scripts (running in the game server).</p>
+<section id="entities">
+<h2>Entities<a class="headerlink" href="#entities" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>uwCreateEntity</p></li>
+<li><p>uwDestroyEntity</p></li>
+<li><p>uwChangeOwner</p></li>
+</ul>
+</section>
+<section id="positions-and-movement">
+<h2>Positions and movement<a class="headerlink" href="#positions-and-movement" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>uwSetPositionYaw</p></li>
+<li><p>uwSetPosition</p></li>
+<li><p>uwSetYaw</p></li>
+<li><p>uwMove</p></li>
+<li><p>uwMoveYaw</p></li>
+<li><p>uwMoveTowards</p></li>
+</ul>
+</section>
+<section id="units-and-buildings">
+<h2>Units and buildings<a class="headerlink" href="#units-and-buildings" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>uwSetLife</p></li>
+<li><p>uwSetMana</p></li>
+<li><p>uwSetAim</p></li>
+<li><p>uwSetRecipe</p></li>
+<li><p>uwSetPriority</p></li>
+<li><p>uwSetShootingCooldown</p></li>
+<li><p>uwSetRegenCooldown</p></li>
+<li><p>uwSetProcessingCooldown</p></li>
+<li><p>uwSetDecay</p></li>
+<li><p>uwSetRevealed</p></li>
+</ul>
+</section>
+<section id="resources">
+<h2>Resources<a class="headerlink" href="#resources" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>uwSetAmount</p></li>
+<li><p>uwSetAttached</p></li>
+</ul>
+</section>
+<section id="forces">
+<h2>Forces<a class="headerlink" href="#forces" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>uwCreateForce</p></li>
+<li><p>uwDestroyForce</p></li>
+<li><p>uwSetForceColor</p></li>
+<li><p>uwSetForceNeutral</p></li>
+<li><p>uwSetForceFinish</p></li>
+<li><p>uwSetForceRace</p></li>
+<li><p>uwSetForceStartingTeam</p></li>
+<li><p>uwSetForceStartingPosition</p></li>
+<li><p>uwSetForeignPolicy</p></li>
+</ul>
+</section>
+<section id="players">
+<h2>Players<a class="headerlink" href="#players" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>uwCreateAiPlayer</p></li>
+<li><p>uwSetPlayerAiConfig</p></li>
+<li><p>uwSetPlayerForce</p></li>
+<li><p>uwPlayerCameraMarker</p></li>
+<li><p>uwPlayerCameraMarkerOverride</p></li>
+<li><p>uwPlayerCameraTileDefault</p></li>
+<li><p>uwPlayerCameraTileExplicit</p></li>
+<li><p>uwPlayerCameraTransform</p></li>
+<li><p>uwPlayerDialogue</p></li>
+<li><p>uwPlayerDialogueKeybind</p></li>
+<li><p>uwPlayerObjectivesReset</p></li>
+<li><p>uwPlayerObjectivesAdd</p></li>
+</ul>
+</section>
+<section id="cutscene">
+<h2>Cutscene<a class="headerlink" href="#cutscene" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>uwCutsceneBegin</p></li>
+<li><p>uwCutsceneEnd</p></li>
+<li><p>uwCutsceneGameSimulation</p></li>
+<li><p>uwCutsceneTime</p></li>
+</ul>
+</section>
+<section id="chat">
+<h2>Chat<a class="headerlink" href="#chat" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>uwSendChatEveryone</p></li>
+<li><p>uwSendChatOne</p></li>
+<li><p>uwSendChatDirect</p></li>
+<li><p>uwSendPing</p></li>
+</ul>
+</section>
+<section id="utility">
+<h2>Utility<a class="headerlink" href="#utility" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>uwDoodadsWithMarker</p></li>
+<li><p>uwDoodadsChangeOwner</p></li>
+<li><p>uwSetGameConfig</p></li>
+<li><p>uwStandardVictoryConditions</p></li>
+<li><p>uwError</p></li>
+<li><p>uwPrint</p></li>
+<li><p>uwRand</p></li>
+</ul>
+</section>
 </section>
 
         </article>
@@ -305,23 +402,23 @@ If you want to use another language, you will need to specify all the imported f
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="programState.html">
+          <a class="next-page" href="../code/index.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Program State</div>
+                <div class="title">Code</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="index.html">
+          <a class="prev-page" href="setupCpp.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Code</div>
+                <div class="title">Setup C++</div>
                 
               </div>
             </a>
@@ -343,8 +440,35 @@ If you want to use another language, you will need to specify all the imported f
         
       </footer>
     </div>
-    <aside class="toc-drawer no-toc">
+    <aside class="toc-drawer">
       
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Functions</a><ul>
+<li><a class="reference internal" href="#entities">Entities</a></li>
+<li><a class="reference internal" href="#positions-and-movement">Positions and movement</a></li>
+<li><a class="reference internal" href="#units-and-buildings">Units and buildings</a></li>
+<li><a class="reference internal" href="#resources">Resources</a></li>
+<li><a class="reference internal" href="#forces">Forces</a></li>
+<li><a class="reference internal" href="#players">Players</a></li>
+<li><a class="reference internal" href="#cutscene">Cutscene</a></li>
+<li><a class="reference internal" href="#chat">Chat</a></li>
+<li><a class="reference internal" href="#utility">Utility</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
       
       
     </aside>
