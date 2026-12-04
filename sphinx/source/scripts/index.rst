@@ -1,5 +1,6 @@
 Scripts
 =======
+
 Scripts are used as part of a custom map or mod.
 
 Scripts are executed within the server.

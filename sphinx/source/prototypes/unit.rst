@@ -1,5 +1,6 @@
 Unit
-----
+====
+
 Both buildings and units are treated as units in the game.
 
 .. note::
@@ -8,10 +9,11 @@ Both buildings and units are treated as units in the game.
 The prototype contains combat related properties, movement speeds or building radius, a list of available recipes, and a list of applicable upgrades.
 Additionally, there are several boolean properties, which modify behavior or requirements of the unit/building.
 
-Example unit
-============
 
-.. code-block:: ini
+Example unit
+------------
+
+.. code-block:: cageini
 
 	[texts]
 	title = /example/units/tank/title
@@ -113,10 +115,11 @@ Example unit
 	vehicle
 	military
 
-Example building
-================
 
-.. code-block:: ini
+Example building
+----------------
+
+.. code-block:: cageini
 
 	[texts]
 	title = /example/buildings/farm/title
@@ -190,8 +193,10 @@ Example building
 	building
 	economy
 
+
 Pivots
-======
+------
+
 3D coordinates of significant points defined in model space (X+ right, Y+ up, Z+ backwards).
 
 - weakPoint, weakRadius - area (surface of a sphere) that other units will target when shooting at this unit/building.
@@ -203,22 +208,28 @@ Pivots
 - cannon - the cannon rotates (up/down) around horizontal axis coming through this point.
 - muzzle, muzzle2 - point(s) of the tip of the muzzle(s).
 
+
 Traits
-======
+------
+
 These are used to determine damage bonuses.
 
 See list of :ref:`common traits <prototypes/traits:Traits>`.
 
+
 Tags
-====
+----
+
 These are used primarily for AI scripts to better control particular units.
 It can also be used by map/mods scripts.
 They have no direct effect on gameplay mechanics.
 
 See list of :ref:`common tags <prototypes/tags:Tags>`.
 
+
 Themes
-======
+------
+
 These are used to initialize most particle systems and some other effects.
 They have no effect on gameplay.
 

@@ -1,12 +1,16 @@
 Callbacks
 =========
 
+
 Game/Map/Connection State Callback
 ----------------------------------
+
 Viz :ref:`code/programState:Game State`, :ref:`code/programState:Map State`, and :ref:`code/programState:Connection State`.
+
 
 Update Callback
 ---------------
+
 This callback is called every time the simulation time progresses (:ref:`tick <code/programState:Ticks>` changes).
 It is also called when game time is not progressing (eg. when paused, or in session), but real time elapses.
 The difference is indicated with the ``stepping`` parameter.
@@ -17,8 +21,10 @@ This callback is the primary driving point for your program.
 	Some ticks may be skipped, eg. when the game is lagging.
 	Use ``>=`` when waiting for number of ticks to pass.
 
+
 Shootings Callback
 ------------------
+
 Shootings events are delivered *asynchronously and unreliably*.
 This event is useful for measuring threat.
 
@@ -98,8 +104,10 @@ Make sure to carefully decode them, as shown in the example below.
 				  }
 			 }
 
+
 Task Completed Callback
 -----------------------
+
 Some functions, such as pathfinding and clusters distances, need more time to compute the results.
 The calculations happen on separate threads internally in the uwapi library.
 Finally, this callback is called, passing in the results, when it finishes.
@@ -113,10 +121,14 @@ This callback may be called at any time, relative to other callbacks - there are
 .. warning::
 	Any entity id may have expired by the time the task completed.
 
+
 Force Eliminated Callback
 -------------------------
+
 This informs you that a force/player lost.
+
 
 Chat Callback
 -------------
+
 You have received a message. Chat events are delivered *asynchronously*.

@@ -1,5 +1,6 @@
 Traits
-------
+======
+
 Units (and buildings) have associated list of traits, which are used to determine damage bonuses.
 
 - unarmed

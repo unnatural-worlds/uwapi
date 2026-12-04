@@ -1,11 +1,14 @@
 Cheats
-------
+======
+
 These may help you with testing your creations.
 Type it in chat.
 All commands start with slash `/`.
 
+
 Game speed
-==========
+----------
+
 Set game speed, in percentages.
 Valid values are from 10 % to 1000 %.
 
@@ -13,8 +16,10 @@ Valid values are from 10 % to 1000 %.
 
 	/gamespeed 100
 
+
 Environment
-===========
+-----------
+
 Set position and speed of sun.
 Speed is between 0 and 10.
 Offset is from 0 to 1.
@@ -24,8 +29,10 @@ Offset is from 0 to 1.
 	/weatherspeed 1.0
 	/weatheroffset 0.0
 
+
 Fog of war
-==========
+----------
+
 Enable or disable fog of war.
 
 .. code-block::
@@ -33,8 +40,10 @@ Enable or disable fog of war.
 	/fogofwar on
 	/fogofwar off
 
+
 Spawning
-========
+--------
+
 Add units, buildings, or resources.
 
 .. code-block::
@@ -43,8 +52,10 @@ Add units, buildings, or resources.
 	/spawn 5 paladin
 	/spawn 1 drill
 
+
 AI
-==
+--
+
 Controls behavior of all ai/bots players.
 
 .. code-block::

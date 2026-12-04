@@ -1,5 +1,6 @@
 Prototypes
 ==========
+
 Prototypes are data definitions used for everything in the game.
 They are loaded with the map, and are immutable.
 
