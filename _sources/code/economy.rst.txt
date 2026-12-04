@@ -1,8 +1,10 @@
 Economy
 =======
 
+
 Recipes And Constructions
 -------------------------
+
 Resources are mined from deposits, or processed from other resources.
 Producing units and researching upgrades works the same as recipes.
 
@@ -50,14 +52,18 @@ Producing units and researching upgrades works the same as recipes.
 
 			 // todo
 
+
 Destroyed Buildings
 ^^^^^^^^^^^^^^^^^^^
+
 When a building is destroyed, same construction is automatically placed in its place (with new entity id).
 It has ``disabled`` priority, you just change it when appropriate.
 Its previous recipe is also restored.
 
+
 Logistics
 ---------
+
 Resources are automatically transported by trucks.
 They will fulfill tasks by their priority, and on first-come-first-serve basis.
 
@@ -82,8 +88,10 @@ Priorities apply to both constructions and recipes.
 			 // percentage of trucks that are idle:
 			 100.0 * World.MyForceStatistics().logisticsUnitsIdle / World.MyForceStatistics().logisticsUnitsTotal
 
+
 Expansion Bases
 ---------------
+
 Each map contains predefined set of bases positions.
 
 .. tab-set::

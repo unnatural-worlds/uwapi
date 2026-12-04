@@ -1,10 +1,12 @@
 Particles
----------
+=========
+
 Particles behavior is hard-coded in the game.
 Different types of effects are determined by a single id.
 
+
 Overview
-========
+--------
 
 +-----------------+-------------------+
 | ID range        | Category          |
@@ -30,7 +32,7 @@ Overview
 
 
 Combat
-======
+------
 
 +-----------+---------------------------------------+
 | Effect    | Equation                              |
@@ -120,7 +122,7 @@ Combat
 
 
 Recipes
-=======
+-------
 
 +-----------------------+------------+
 | Recipe effect         | ID         |
@@ -134,7 +136,7 @@ Recipes
 
 
 Extra
-=====
+-----
 
 +-------------+--------+
 | Effect      | ID     |

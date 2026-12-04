@@ -1,5 +1,6 @@
 Setup Python
 ============
+
 Instructions to install Python:
 
 .. tab-set::

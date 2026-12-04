@@ -1,6 +1,7 @@
 Military
 ========
 
+
 Orders
 ------
 
@@ -44,6 +45,7 @@ You can have multiple orders queued for each unit.
 			 o.priority |= UwOrderPriorityFlags.Enqueue;
 			 Commands.Order(ownId, o);
 
+
 Tips For Military Maneuvers
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -84,8 +86,10 @@ Tips For Military Maneuvers
 			 surroundingPositions.Sort((a, b) => Map.DistanceEstimate(myPosition, a).CompareTo(Map.DistanceEstimate(myPosition, b)));
 			 var flankingPosition = surroundingPositions[surroundingPositions.Count / 2]; // note that this picks left or right flanking position at random
 
+
 Shooting
 --------
+
 Units will automatically target appropriate enemies in their vicinity.
 
 Requirements for shooting:
@@ -98,8 +102,10 @@ Most units can shoot in straight line only.
 Some units can shoot in an arc, which is defined by ``shooterElevation`` and ``targetElevation``.
 This allows to shoot "over a horizon", or "behind a corner".
 
+
 Explosions
 ----------
+
 A unit may have any combination (or none) of the following triggers:
 
 - ``explodesWhenAttacks`` - suicidal unit.
@@ -108,19 +114,24 @@ A unit may have any combination (or none) of the following triggers:
 
 When a unit explodes, it does splash damage in area around it.
 
+
 Splash
 ------
+
 Splash means the damage is an area-of-effect.
 It is centered at the target of shooting, or at the unit that explodes, and is circular with specified radius.
 
 Damage of splash decreases with distance from center, which is determined by ``splashFractionAtEdge``.
 It may also affect own/ally units, depending on ``splashFractionToFriendly``.
 
+
 Damage Bonuses
 --------------
+
 Each unit has a set of traits associated with it, similar to tags. Traits have defined bonuses vs other traits.
 
 Eg. siege trait has bonus vs building trait.
+
 
 Life Regeneration
 -----------------
@@ -129,8 +140,10 @@ Life regeneration has a delay, which is extended whenever the unit is attacked, 
 When the delay expires, the unit starts healing at the specified rate.
 The healing is slightly randomized.
 
+
 Upgrades
 --------
+
 Research usually consumes some resources to produce upgrades.
 Upgrades will stack, up to a specified limit.
 This means that the upgrades have a ramp-up phase.

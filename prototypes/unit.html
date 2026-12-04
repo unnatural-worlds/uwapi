@@ -7,7 +7,7 @@
 
     <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>Unit - UW API documentation</title>
-      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
@@ -18,20 +18,20 @@
 
 <style>
   body {
-    --color-code-background: #f2f2f2;
-  --color-code-foreground: #1e1e1e;
+    --color-code-background: #f8f8f8;
+  --color-code-foreground: black;
   
   }
   @media not print {
     body[data-theme="dark"] {
-      --color-code-background: #202020;
-  --color-code-foreground: #d0d0d0;
+      --color-code-background: #1d2331;
+  --color-code-foreground: #d4d2c8;
   
     }
     @media (prefers-color-scheme: dark) {
       body:not([data-theme="light"]) {
-        --color-code-background: #202020;
-  --color-code-foreground: #d0d0d0;
+        --color-code-background: #1d2331;
+  --color-code-foreground: #d4d2c8;
   
       }
     }
@@ -248,6 +248,7 @@
 <li class="toctree-l2"><a class="reference internal" href="resource.html">Resource</a></li>
 <li class="toctree-l2"><a class="reference internal" href="recipe.html">Recipe</a></li>
 <li class="toctree-l2"><a class="reference internal" href="upgrade.html">Upgrade</a></li>
+<li class="toctree-l2"><a class="reference internal" href="traits.html">Traits</a></li>
 <li class="toctree-l2"><a class="reference internal" href="tags.html">Tags</a></li>
 <li class="toctree-l2"><a class="reference internal" href="particles.html">Particles</a></li>
 </ul>
@@ -301,175 +302,235 @@
 Additionally, there are several boolean properties, which modify behavior or requirements of the unit/building.</p>
 <section id="example-unit">
 <h2>Example unit<a class="headerlink" href="#example-unit" title="Link to this heading">¶</a></h2>
-<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[texts]</span>
-<span class="na">title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/title</span>
-<span class="na">description</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/description</span>
+<div class="highlight-cageini notranslate"><div class="highlight"><pre><span></span><span class="k">[texts]</span>
+<span class="na">title </span><span class="o">=</span><span class="s"> /example/units/tank/title</span>
+<span class="na">description </span><span class="o">=</span><span class="s"> /example/units/tank/description</span>
 
 <span class="k">[unit]</span>
-<span class="na">mobile</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">true</span>
-<span class="na">visionRange</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">110</span><span class="w"> </span><span class="c1"># meters</span>
-<span class="na">stealthRange</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">60</span><span class="w"> </span><span class="c1"># meters</span>
-<span class="na">aggroRange</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">90</span><span class="w"> </span><span class="c1"># meters</span>
-<span class="na">minimapIconScale</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">1</span>
-<span class="na">score</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">15</span>
-<span class="na">deathDuration</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">10</span><span class="w"> </span><span class="c1"># seconds</span>
+<span class="na">mobile </span><span class="o">=</span><span class="s"> true</span>
+<span class="na">visionRange </span><span class="o">=</span><span class="s"> 110 </span><span class="c1"># meters</span>
+<span class="na">stealthRange </span><span class="o">=</span><span class="s"> 60 </span><span class="c1"># meters</span>
+<span class="na">aggroRange </span><span class="o">=</span><span class="s"> 90 </span><span class="c1"># meters</span>
+<span class="na">minimapIconScale </span><span class="o">=</span><span class="s"> 1</span>
+<span class="na">score </span><span class="o">=</span><span class="s"> 15</span>
+<span class="na">deathDuration </span><span class="o">=</span><span class="s"> 10 </span><span class="c1"># seconds</span>
 
 <span class="k">[defense]</span>
-<span class="na">theme</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">mechanical</span>
-<span class="na">life</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">180</span>
-<span class="na">lifeRegen</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0</span>
-<span class="na">regenDelay</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">15</span><span class="w"> </span><span class="c1"># seconds</span>
-<span class="na">initialLife</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">180</span>
+<span class="na">theme </span><span class="o">=</span><span class="s"> mechanical</span>
+<span class="na">life </span><span class="o">=</span><span class="s"> 180</span>
+<span class="na">lifeRegen </span><span class="o">=</span><span class="s"> 0</span>
+<span class="na">regenDelay </span><span class="o">=</span><span class="s"> 15 </span><span class="c1"># seconds</span>
+<span class="na">initialLife </span><span class="o">=</span><span class="s"> 180</span>
 
 <span class="k">[speeds]</span>
-<span class="na">road</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">20</span><span class="w"> </span><span class="c1"># meters per second</span>
-<span class="na">flat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">20</span>
-<span class="na">rough</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">15</span>
-<span class="na">cliffs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0</span>
-<span class="na">water</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0</span>
+<span class="na">road </span><span class="o">=</span><span class="s"> 20 </span><span class="c1"># meters per second</span>
+<span class="na">flat </span><span class="o">=</span><span class="s"> 20</span>
+<span class="na">rough </span><span class="o">=</span><span class="s"> 15</span>
+<span class="na">cliffs </span><span class="o">=</span><span class="s"> 0</span>
+<span class="na">water </span><span class="o">=</span><span class="s"> 0</span>
 
 <span class="k">[weapon]</span>
-<span class="na">rate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">2.0</span><span class="w"> </span><span class="c1"># shots per second</span>
-<span class="na">dps</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">18</span>
-<span class="na">damageFractionAtLowLife</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0.5</span>
-<span class="na">minRange</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0</span><span class="w"> </span><span class="c1"># meters</span>
-<span class="na">range</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">35</span><span class="w"> </span><span class="c1"># meters</span>
-<span class="na">elevation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0</span><span class="w"> </span><span class="c1"># degrees</span>
-<span class="na">targetElevation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0</span><span class="w"> </span><span class="c1"># degrees</span>
-<span class="na">splashRadius</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0</span><span class="w"> </span><span class="c1"># meters</span>
-<span class="na">splashFractionAtEdge</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0.7</span>
-<span class="na">splashFractionToFriendly</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0</span>
-<span class="na">theme</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">kinetic</span>
+<span class="na">rate </span><span class="o">=</span><span class="s"> 2.0 </span><span class="c1"># shots per second</span>
+<span class="na">dps </span><span class="o">=</span><span class="s"> 18</span>
+<span class="na">damageFractionAtLowLife </span><span class="o">=</span><span class="s"> 0.5</span>
+<span class="na">minRange </span><span class="o">=</span><span class="s"> 0 </span><span class="c1"># meters</span>
+<span class="na">range </span><span class="o">=</span><span class="s"> 35 </span><span class="c1"># meters</span>
+<span class="na">elevation </span><span class="o">=</span><span class="s"> 0 </span><span class="c1"># degrees</span>
+<span class="na">targetElevation </span><span class="o">=</span><span class="s"> 0 </span><span class="c1"># degrees</span>
+<span class="na">splashRadius </span><span class="o">=</span><span class="s"> 0 </span><span class="c1"># meters</span>
+<span class="na">splashFractionAtEdge </span><span class="o">=</span><span class="s"> 0.7</span>
+<span class="na">splashFractionToFriendly </span><span class="o">=</span><span class="s"> 0</span>
+<span class="na">theme </span><span class="o">=</span><span class="s"> kinetic</span>
 
 <span class="k">[graphics]</span>
-<span class="na">icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/icon.png</span>
-<span class="na">base</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/tank.glb?base</span>
-<span class="na">turret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/tank.glb?turret</span>
-<span class="na">cannon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/tank.glb?cannon</span>
-<span class="na">death</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/tank_death.glb</span>
-<span class="na">wreck</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/tank_wreck.glb</span>
-<span class="na">footprints</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/footprints.glb</span>
-<span class="na">symbol</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/symbols/front_line.png</span>
+<span class="na">icon </span><span class="o">=</span><span class="s"> /example/units/tank/icon.png</span>
+<span class="na">base </span><span class="o">=</span><span class="s"> /example/units/tank/tank.glb?base</span>
+<span class="na">turret </span><span class="o">=</span><span class="s"> /example/units/tank/tank.glb?turret</span>
+<span class="na">cannon </span><span class="o">=</span><span class="s"> /example/units/tank/tank.glb?cannon</span>
+<span class="na">death </span><span class="o">=</span><span class="s"> /example/units/tank/tank_death.glb</span>
+<span class="na">wreck </span><span class="o">=</span><span class="s"> /example/units/tank/tank_wreck.glb</span>
+<span class="na">footprints </span><span class="o">=</span><span class="s"> /example/units/tank/footprints.glb</span>
+<span class="na">symbol </span><span class="o">=</span><span class="s"> /example/symbols/front_line.png</span>
 
 <span class="k">[animations]</span>
-<span class="na">attack</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/tank.glb?attack</span>
-<span class="na">death</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/tank_death.glb?death</span>
-<span class="na">idle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/tank.glb?idle</span>
-<span class="na">random</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/tank.glb?random</span>
-<span class="na">walk</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/tank.glb?walk</span>
+<span class="na">attack </span><span class="o">=</span><span class="s"> /example/units/tank/tank.glb?attack</span>
+<span class="na">death </span><span class="o">=</span><span class="s"> /example/units/tank/tank_death.glb?death</span>
+<span class="na">idle </span><span class="o">=</span><span class="s"> /example/units/tank/tank.glb?idle</span>
+<span class="na">random </span><span class="o">=</span><span class="s"> /example/units/tank/tank.glb?random</span>
+<span class="na">walk </span><span class="o">=</span><span class="s"> /example/units/tank/tank.glb?walk</span>
 
 <span class="k">[sounds]</span>
-<span class="na">attack</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/attack.wav</span>
-<span class="na">death</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/death.wav</span>
-<span class="na">hit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/hit.wav</span>
-<span class="na">impact</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/impact.wav</span>
-<span class="na">selection</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/selection.wav</span>
-<span class="na">walk</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/walk.wav</span>
-<span class="na">random</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/random.wav</span>
-<span class="na">spawn</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/units/tank/spawn.wav</span>
+<span class="na">attack </span><span class="o">=</span><span class="s"> /example/units/tank/attack.wav</span>
+<span class="na">death </span><span class="o">=</span><span class="s"> /example/units/tank/death.wav</span>
+<span class="na">hit </span><span class="o">=</span><span class="s"> /example/units/tank/hit.wav</span>
+<span class="na">impact </span><span class="o">=</span><span class="s"> /example/units/tank/impact.wav</span>
+<span class="na">selection </span><span class="o">=</span><span class="s"> /example/units/tank/selection.wav</span>
+<span class="na">walk </span><span class="o">=</span><span class="s"> /example/units/tank/walk.wav</span>
+<span class="na">random </span><span class="o">=</span><span class="s"> /example/units/tank/random.wav</span>
+<span class="na">spawn </span><span class="o">=</span><span class="s"> /example/units/tank/spawn.wav</span>
 
 <span class="k">[randomAnimation]</span>
-<span class="na">delayMin</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">20</span><span class="w"> </span><span class="c1"># seconds</span>
-<span class="na">delayMax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">90</span>
-<span class="na">duration</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">1</span>
+<span class="na">delayMin </span><span class="o">=</span><span class="s"> 20 </span><span class="c1"># seconds</span>
+<span class="na">delayMax </span><span class="o">=</span><span class="s"> 90</span>
+<span class="na">duration </span><span class="o">=</span><span class="s"> 1</span>
 
 <span class="k">[particles]</span>
-<span class="na">attack</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">12030</span>
-<span class="na">death</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">12030</span>
-<span class="na">hit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">11030</span>
-<span class="na">impact</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">12030</span>
-<span class="na">splash</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">12030</span>
+<span class="na">attack </span><span class="o">=</span><span class="s"> 12030</span>
+<span class="na">death </span><span class="o">=</span><span class="s"> 12030</span>
+<span class="na">hit </span><span class="o">=</span><span class="s"> 11030</span>
+<span class="na">impact </span><span class="o">=</span><span class="s"> 12030</span>
+<span class="na">splash </span><span class="o">=</span><span class="s"> 12030</span>
 
 <span class="k">[pivots]</span>
-<span class="na">weakPoint</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0 1 0</span>
-<span class="na">cargo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0 1 0</span>
-<span class="na">weakRadius</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">1</span>
-<span class="na">iconsAltitude</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">1</span>
-<span class="na">turret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0 1 0</span>
-<span class="na">cannon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0 1.5 0</span>
-<span class="na">muzzle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0 1.5 -1.2</span>
+<span class="na">weakPoint </span><span class="o">=</span><span class="s"> 0 1 0</span>
+<span class="na">cargo </span><span class="o">=</span><span class="s"> 0 1 0</span>
+<span class="na">weakRadius </span><span class="o">=</span><span class="s"> 1</span>
+<span class="na">iconsAltitude </span><span class="o">=</span><span class="s"> 1</span>
+<span class="na">turret </span><span class="o">=</span><span class="s"> 0 1 0</span>
+<span class="na">cannon </span><span class="o">=</span><span class="s"> 0 1.5 0</span>
+<span class="na">muzzle </span><span class="o">=</span><span class="s"> 0 1.5 -1.2</span>
 
 <span class="k">[restrictedModeRequirements]</span>
-<span class="na">skipImplicit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">false</span>
+<span class="na">skipImplicit </span><span class="o">=</span><span class="s"> false</span>
+
+<span class="k">[traits]</span>
+<span class="s">mechanical</span>
+<span class="s">flanking</span>
+<span class="s">physical</span>
 
 <span class="k">[tags]</span>
-<span class="na">vehicle</span>
-<span class="na">military</span>
+<span class="s">vehicle</span>
+<span class="s">military</span>
 </pre></div>
 </div>
 </section>
 <section id="example-building">
 <h2>Example building<a class="headerlink" href="#example-building" title="Link to this heading">¶</a></h2>
-<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[texts]</span>
-<span class="na">title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/title</span>
-<span class="na">description</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/description</span>
+<div class="highlight-cageini notranslate"><div class="highlight"><pre><span></span><span class="k">[texts]</span>
+<span class="na">title </span><span class="o">=</span><span class="s"> /example/buildings/farm/title</span>
+<span class="na">description </span><span class="o">=</span><span class="s"> /example/buildings/farm/description</span>
 
 <span class="k">[unit]</span>
-<span class="na">mobile</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">false</span>
-<span class="na">visionRange</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">70</span><span class="w"> </span><span class="c1"># meters</span>
-<span class="na">minimapIconScale</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">1</span>
-<span class="na">score</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">25</span>
-<span class="na">deathDuration</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">15</span><span class="w"> </span><span class="c1"># seconds</span>
-<span class="na">radius</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">15</span><span class="w"> </span><span class="c1"># meters</span>
+<span class="na">mobile </span><span class="o">=</span><span class="s"> false</span>
+<span class="na">visionRange </span><span class="o">=</span><span class="s"> 70 </span><span class="c1"># meters</span>
+<span class="na">minimapIconScale </span><span class="o">=</span><span class="s"> 1</span>
+<span class="na">score </span><span class="o">=</span><span class="s"> 25</span>
+<span class="na">deathDuration </span><span class="o">=</span><span class="s"> 15 </span><span class="c1"># seconds</span>
+<span class="na">radius </span><span class="o">=</span><span class="s"> 15 </span><span class="c1"># meters</span>
 
 <span class="k">[defense]</span>
-<span class="na">theme</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">building</span>
-<span class="na">life</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">500</span>
-<span class="na">lifeRegen</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0</span><span class="w"> </span><span class="c1"># life per second</span>
-<span class="na">regenDelay</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">30</span><span class="w"> </span><span class="c1"># seconds</span>
-<span class="na">initialLife</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">500</span>
+<span class="na">theme </span><span class="o">=</span><span class="s"> building</span>
+<span class="na">life </span><span class="o">=</span><span class="s"> 500</span>
+<span class="na">lifeRegen </span><span class="o">=</span><span class="s"> 0 </span><span class="c1"># life per second</span>
+<span class="na">regenDelay </span><span class="o">=</span><span class="s"> 30 </span><span class="c1"># seconds</span>
+<span class="na">initialLife </span><span class="o">=</span><span class="s"> 500</span>
 
 <span class="k">[terrains]</span>
 <span class="c1"># each line is one condition and all conditions have to be met</span>
 <span class="c1"># format: list of terrain indices = minimum and maximum percentage coverage</span>
-<span class="na">road,flat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">100, 100</span><span class="w"> </span><span class="c1"># roads + flat must cover 100 % of tiles</span>
+<span class="na">road,flat </span><span class="o">=</span><span class="s"> 100, 100 </span><span class="c1"># roads + flat must cover 100 % of tiles</span>
 
 <span class="k">[graphics]</span>
-<span class="na">icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/icon.png</span>
-<span class="na">construction</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/farm_construction.glb</span>
-<span class="na">base</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/farm.glb</span>
-<span class="na">death</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/farm_death.glb</span>
-<span class="na">symbol</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/symbols/economy.png</span>
+<span class="na">icon </span><span class="o">=</span><span class="s"> /example/buildings/farm/icon.png</span>
+<span class="na">construction </span><span class="o">=</span><span class="s"> /example/buildings/farm/farm_construction.glb</span>
+<span class="na">base </span><span class="o">=</span><span class="s"> /example/buildings/farm/farm.glb</span>
+<span class="na">death </span><span class="o">=</span><span class="s"> /example/buildings/farm/farm_death.glb</span>
+<span class="na">symbol </span><span class="o">=</span><span class="s"> /example/symbols/economy.png</span>
 
 <span class="k">[animations]</span>
-<span class="na">construction</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/farm_construction.glb?construction</span>
-<span class="na">idle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/farm.glb?idle</span>
-<span class="na">processing</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/farm.glb?processing</span>
-<span class="na">death</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/farm_death.glb?death</span>
+<span class="na">construction </span><span class="o">=</span><span class="s"> /example/buildings/farm/farm_construction.glb?construction</span>
+<span class="na">idle </span><span class="o">=</span><span class="s"> /example/buildings/farm/farm.glb?idle</span>
+<span class="na">processing </span><span class="o">=</span><span class="s"> /example/buildings/farm/farm.glb?processing</span>
+<span class="na">death </span><span class="o">=</span><span class="s"> /example/buildings/farm/farm_death.glb?death</span>
 
 <span class="k">[sounds]</span>
-<span class="na">construction</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/construction.wav</span>
-<span class="na">death</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/death.wav</span>
-<span class="na">hit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/hit.wav</span>
-<span class="na">processing</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/processing.wav</span>
-<span class="na">selection</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/selection.wav</span>
-<span class="na">spawn</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/buildings/farm/spawn.wav</span>
+<span class="na">construction </span><span class="o">=</span><span class="s"> /example/buildings/farm/construction.wav</span>
+<span class="na">death </span><span class="o">=</span><span class="s"> /example/buildings/farm/death.wav</span>
+<span class="na">hit </span><span class="o">=</span><span class="s"> /example/buildings/farm/hit.wav</span>
+<span class="na">processing </span><span class="o">=</span><span class="s"> /example/buildings/farm/processing.wav</span>
+<span class="na">selection </span><span class="o">=</span><span class="s"> /example/buildings/farm/selection.wav</span>
+<span class="na">spawn </span><span class="o">=</span><span class="s"> /example/buildings/farm/spawn.wav</span>
 
 <span class="k">[particles]</span>
-<span class="na">hit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">11030</span>
-<span class="na">death</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">12030</span>
+<span class="na">hit </span><span class="o">=</span><span class="s"> 11030</span>
+<span class="na">death </span><span class="o">=</span><span class="s"> 12030</span>
 
 <span class="k">[pivots]</span>
-<span class="na">weakPoint</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0 2 0</span>
-<span class="na">processingParticles</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0 1 0</span>
-<span class="na">processingHologram</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">0 2 0</span>
-<span class="na">weakRadius</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">5</span>
-<span class="na">iconsAltitude</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">2</span>
+<span class="na">weakPoint </span><span class="o">=</span><span class="s"> 0 2 0</span>
+<span class="na">processingParticles </span><span class="o">=</span><span class="s"> 0 1 0</span>
+<span class="na">processingHologram </span><span class="o">=</span><span class="s"> 0 2 0</span>
+<span class="na">weakRadius </span><span class="o">=</span><span class="s"> 5</span>
+<span class="na">iconsAltitude </span><span class="o">=</span><span class="s"> 2</span>
 
 <span class="k">[recipes]</span>
-<span class="na">/example/recipes/food.proto</span>
+<span class="s">/example/recipes/food.proto</span>
 
 <span class="k">[upgrades]</span>
-<span class="na">/example/upgrades/fortification.proto</span>
+<span class="s">/example/upgrades/fortification.proto</span>
 
 <span class="k">[restrictedModeRequirements]</span>
-<span class="na">skipImplicit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">false</span>
+<span class="na">skipImplicit </span><span class="o">=</span><span class="s"> false</span>
+
+<span class="k">[traits]</span>
+<span class="s">mechanical</span>
 
 <span class="k">[tags]</span>
-<span class="na">building</span>
-<span class="na">economy</span>
+<span class="s">building</span>
+<span class="s">economy</span>
 </pre></div>
 </div>
+</section>
+<section id="pivots">
+<h2>Pivots<a class="headerlink" href="#pivots" title="Link to this heading">¶</a></h2>
+<p>3D coordinates of significant points defined in model space (X+ right, Y+ up, Z+ backwards).</p>
+<ul class="simple">
+<li><p>weakPoint, weakRadius - area (surface of a sphere) that other units will target when shooting at this unit/building.</p></li>
+<li><p>processingParticles - where a particle effect starts when processing a recipe (eg. smoke coming from chimney).</p></li>
+<li><p>processingHologram - point where a holographic projection of the recipe is shown, eg. when producing units.</p></li>
+<li><p>iconsAltitude - how far above ground is the strategic icon for the unit/building.</p></li>
+<li><p>cargo - position where the carried resource is shown at.</p></li>
+<li><p>turret - the turret rotates (left/right) around vertical axis coming through this point.</p></li>
+<li><p>cannon - the cannon rotates (up/down) around horizontal axis coming through this point.</p></li>
+<li><p>muzzle, muzzle2 - point(s) of the tip of the muzzle(s).</p></li>
+</ul>
+</section>
+<section id="traits">
+<h2>Traits<a class="headerlink" href="#traits" title="Link to this heading">¶</a></h2>
+<p>These are used to determine damage bonuses.</p>
+<p>See list of <a class="reference internal" href="traits.html#traits"><span class="std std-ref">common traits</span></a>.</p>
+</section>
+<section id="tags">
+<h2>Tags<a class="headerlink" href="#tags" title="Link to this heading">¶</a></h2>
+<p>These are used primarily for AI scripts to better control particular units.
+It can also be used by map/mods scripts.
+They have no direct effect on gameplay mechanics.</p>
+<p>See list of <a class="reference internal" href="tags.html#tags"><span class="std std-ref">common tags</span></a>.</p>
+</section>
+<section id="themes">
+<h2>Themes<a class="headerlink" href="#themes" title="Link to this heading">¶</a></h2>
+<p>These are used to initialize most particle systems and some other effects.
+They have no effect on gameplay.</p>
+<p>Damage themes:</p>
+<ul class="simple">
+<li><p>antimatter</p></li>
+<li><p>corrosive</p></li>
+<li><p>fire</p></li>
+<li><p>kinetic</p></li>
+<li><p>laser</p></li>
+<li><p>plasma</p></li>
+</ul>
+<p>Defense themes:</p>
+<ul class="simple">
+<li><p>mechanical</p></li>
+<li><p>mechEnergy</p></li>
+<li><p>mechBuilding</p></li>
+<li><p>biological</p></li>
+<li><p>bioEnergy</p></li>
+<li><p>bioBuilding</p></li>
+<li><p>rock</p></li>
+<li><p>nature</p></li>
+<li><p>invulnerable</p></li>
+</ul>
 </section>
 </section>
 
@@ -531,6 +592,10 @@ Additionally, there are several boolean properties, which modify behavior or req
 <li><a class="reference internal" href="#">Unit</a><ul>
 <li><a class="reference internal" href="#example-unit">Example unit</a></li>
 <li><a class="reference internal" href="#example-building">Example building</a></li>
+<li><a class="reference internal" href="#pivots">Pivots</a></li>
+<li><a class="reference internal" href="#traits">Traits</a></li>
+<li><a class="reference internal" href="#tags">Tags</a></li>
+<li><a class="reference internal" href="#themes">Themes</a></li>
 </ul>
 </li>
 </ul>

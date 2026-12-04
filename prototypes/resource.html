@@ -7,7 +7,7 @@
 
     <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>Resource - UW API documentation</title>
-      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
@@ -18,20 +18,20 @@
 
 <style>
   body {
-    --color-code-background: #f2f2f2;
-  --color-code-foreground: #1e1e1e;
+    --color-code-background: #f8f8f8;
+  --color-code-foreground: black;
   
   }
   @media not print {
     body[data-theme="dark"] {
-      --color-code-background: #202020;
-  --color-code-foreground: #d0d0d0;
+      --color-code-background: #1d2331;
+  --color-code-foreground: #d4d2c8;
   
     }
     @media (prefers-color-scheme: dark) {
       body:not([data-theme="light"]) {
-        --color-code-background: #202020;
-  --color-code-foreground: #d0d0d0;
+        --color-code-background: #1d2331;
+  --color-code-foreground: #d4d2c8;
   
       }
     }
@@ -248,6 +248,7 @@
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Resource</a></li>
 <li class="toctree-l2"><a class="reference internal" href="recipe.html">Recipe</a></li>
 <li class="toctree-l2"><a class="reference internal" href="upgrade.html">Upgrade</a></li>
+<li class="toctree-l2"><a class="reference internal" href="traits.html">Traits</a></li>
 <li class="toctree-l2"><a class="reference internal" href="tags.html">Tags</a></li>
 <li class="toctree-l2"><a class="reference internal" href="particles.html">Particles</a></li>
 </ul>
@@ -295,27 +296,27 @@
 <p>Defines properties of a resource - aka a crate/pallet/barrel that would exist in the world.</p>
 <section id="example">
 <h2>Example<a class="headerlink" href="#example" title="Link to this heading">¶</a></h2>
-<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[texts]</span>
-<span class="na">title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/resources/iron/title</span>
-<span class="na">description</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/resources/iron/description</span>
+<div class="highlight-cageini notranslate"><div class="highlight"><pre><span></span><span class="k">[texts]</span>
+<span class="na">title </span><span class="o">=</span><span class="s"> /example/resources/iron/title</span>
+<span class="na">description </span><span class="o">=</span><span class="s"> /example/resources/iron/description</span>
 
 <span class="k">[resource]</span>
-<span class="na">global</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">false</span>
-<span class="na">tutorialRequiresNoProduction</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">false</span>
-<span class="na">maximumProcessingOutput</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">10</span>
-<span class="na">verticalSeparationDistance</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">3.5</span><span class="w"> </span><span class="c1"># meters</span>
+<span class="na">global </span><span class="o">=</span><span class="s"> false</span>
+<span class="na">tutorialRequiresNoProduction </span><span class="o">=</span><span class="s"> false</span>
+<span class="na">maximumProcessingOutput </span><span class="o">=</span><span class="s"> 10</span>
+<span class="na">verticalSeparationDistance </span><span class="o">=</span><span class="s"> 3.5 </span><span class="c1"># meters</span>
 
 <span class="k">[graphics]</span>
-<span class="na">icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/resources/iron/icon.png</span>
-<span class="na">base</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/resources/iron/iron.glb</span>
+<span class="na">icon </span><span class="o">=</span><span class="s"> /example/resources/iron/icon.png</span>
+<span class="na">base </span><span class="o">=</span><span class="s"> /example/resources/iron/iron.glb</span>
 
 <span class="k">[sounds]</span>
-<span class="na">selection</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/resources/iron/selection.wav</span>
-<span class="na">manipulation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/example/resources/iron/manipulation.wav</span>
+<span class="na">selection </span><span class="o">=</span><span class="s"> /example/resources/iron/selection.wav</span>
+<span class="na">manipulation </span><span class="o">=</span><span class="s"> /example/resources/iron/manipulation.wav</span>
 
 <span class="k">[tags]</span>
-<span class="na">material</span>
-<span class="na">mineable</span>
+<span class="s">material</span>
+<span class="s">mineable</span>
 </pre></div>
 </div>
 </section>

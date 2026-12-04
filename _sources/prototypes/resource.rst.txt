@@ -1,11 +1,13 @@
 Resource
---------
+========
+
 Defines properties of a resource - aka a crate/pallet/barrel that would exist in the world.
 
-Example
-=======
 
-.. code-block:: ini
+Example
+-------
+
+.. code-block:: cageini
 
 	[texts]
 	title = /example/resources/iron/title

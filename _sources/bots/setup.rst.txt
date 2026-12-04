@@ -1,5 +1,6 @@
 Setup
 =====
+
 You can write your bot in any language, as long as it can load a dynamic/shared library (.dll/.so).
 The shared library is distributed together with the game.
 
@@ -8,6 +9,7 @@ Furthermore, it contains convenient wrappers for Python and C# for easy start.
 
 .. important::
 	Do *not* use Flatpak, or Snap, or any other containerization for Steam on Linux.
+
 
 Steam Appid Txt
 ---------------
@@ -25,6 +27,7 @@ You may also start the game client, game server, built-in AI, or any other assoc
 
 It is recommended to remove the ``steam_appid.txt`` when you are done with your AI/bot program.
 Presence of the file may cause corruption of some files when the game is updated.
+
 
 Game Install Path
 -----------------
@@ -50,8 +53,10 @@ Game Install Path
 
 		Default path: ``~/Library/Application Support/Steam/steamapps/common/Unnatural Worlds/bin``
 
+
 Show Extra Information
 ----------------------
+
 In the game, navigate to *Options*, *User Interface*, and change *Selected info level* to *Extra*.
 This will show you additional information about any single thing you select in the game.
 For example: unit id, its state, position (both index and 3D coordinates), etc.

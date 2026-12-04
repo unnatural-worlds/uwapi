@@ -1,6 +1,8 @@
 Program State
 =============
+
 The program state is controlled by several independent variables.
+
 
 Game State
 ----------
@@ -15,6 +17,7 @@ Game State
 - ``CutscenePaused`` - the game is playing a cut-scene, and game time is stopped. It will return to the ``Game`` state when the cut-scene finishes.
 - ``CutsceneRunning`` - the game is playing a cut-scene, and simulation continues. It will return to the ``Game`` state when the cut-scene finishes.
 - ``Finish`` - game is over. Winners and defeated have been declared.
+
 
 Map State
 ---------
@@ -31,6 +34,7 @@ Map State
 
 Accessing any of the map-related functions when the map is *not* ``Loaded`` will crash the game, since all data are loaded concurrently.
 
+
 Connection State
 ----------------
 
@@ -39,8 +43,10 @@ Connection State
 - ``Connected`` - connection has been fully established. We are receiving data, and can send commands.
 - ``Error`` - connection has been closed or broken. Do *not* send any commands.
 
+
 Ticks
 -----
+
 Ticks are the measurement of time in the game simulation.
 
 When ticks are ticking, units are moving.

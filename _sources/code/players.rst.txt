@@ -1,20 +1,27 @@
 Players & Forces
 ================
+
 Usually, there is one-to-one mapping between players and forces.
 But the game is designed for other modes too.
 
+
 Players
 -------
+
 Each client connected to the game server is separate player.
 Each player has a name, and an avatar.
 Finally, each player is associated with up to one force.
 
+
 Observers
 ^^^^^^^^^
+
 A player that is not associated with any force is an observer.
+
 
 Admin
 ^^^^^
+
 Admin player has full control over the game:
 
 - starts the game,
@@ -25,14 +32,18 @@ Admin player has full control over the game:
 Typically, the player that hosts the game will become the admin.
 However, in some cases, such as tournaments, it is possible that the host and admin are separate.
 
+
 Forces
 ------
+
 Forces represent the actual armies in the world.
 Each force has associated a color, a starting position, and a race.
 Each unit has associated owner - one of the forces.
 
+
 Controllers
 ^^^^^^^^^^^
+
 Notice that multiple players can be associated with one force.
 In that case, these players share ownership of all the units associated with the force.
 
@@ -42,13 +53,17 @@ Any automated system in the game (eg. logistics controls for trucks) will not gi
 .. note::
 	Controllers are only partially implemented in the game for now.
 
+
 Neutral
 ^^^^^^^
+
 Some units in the game are not associated with any force.
 These are neutral rocks, trees, decorations, ore deposits, etc.
 
+
 Foreign Policies
 ----------------
+
 Each force has associated a policy with each other force.
 Policies define how armies of different forces act towards each other.
 
@@ -56,14 +71,18 @@ Two forces can be allies, neutral, or enemies with each other.
 
 The game has additional enumeration values for some edge cases.
 
+
 Diplomacy
 ^^^^^^^^^
+
 When diplomacy is enabled in the game, players may offer policy changes to other forces.
 Declaring a war is immediately applied.
 Offering a peace or alliance needs to be accepted by counter-party by also offering the same policy.
 
+
 Teams
 ^^^^^
+
 Before a match starts, all forces are assigned into teams.
 All forces in same team are assigned as allies with each other.
 Forces in different teams are assigned as enemies.

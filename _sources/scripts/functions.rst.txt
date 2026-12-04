@@ -1,6 +1,8 @@
 Functions
 =========
+
 Functionality available only in scripts (running in the game server).
+
 
 Entities
 --------
@@ -8,6 +10,7 @@ Entities
 - uwCreateEntity
 - uwDestroyEntity
 - uwChangeOwner
+
 
 Positions and movement
 ----------------------
@@ -18,6 +21,7 @@ Positions and movement
 - uwMove
 - uwMoveYaw
 - uwMoveTowards
+
 
 Units and buildings
 -------------------
@@ -33,11 +37,13 @@ Units and buildings
 - uwSetDecay
 - uwSetRevealed
 
+
 Resources
 ---------
 
 - uwSetAmount
 - uwSetAttached
+
 
 Forces
 ------
@@ -51,6 +57,7 @@ Forces
 - uwSetForceStartingTeam
 - uwSetForceStartingPosition
 - uwSetForeignPolicy
+
 
 Players
 -------
@@ -68,6 +75,7 @@ Players
 - uwPlayerObjectivesReset
 - uwPlayerObjectivesAdd
 
+
 Cutscene
 --------
 
@@ -76,6 +84,7 @@ Cutscene
 - uwCutsceneGameSimulation
 - uwCutsceneTime
 
+
 Chat
 ----
 
@@ -83,6 +92,7 @@ Chat
 - uwSendChatOne
 - uwSendChatDirect
 - uwSendPing
+
 
 Utility
 -------

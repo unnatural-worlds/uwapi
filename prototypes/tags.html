@@ -3,11 +3,11 @@
   <head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Particles" href="particles.html"><link rel="prev" title="Upgrade" href="upgrade.html">
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Particles" href="particles.html"><link rel="prev" title="Traits" href="traits.html">
 
     <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>Tags - UW API documentation</title>
-      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
@@ -18,20 +18,20 @@
 
 <style>
   body {
-    --color-code-background: #f2f2f2;
-  --color-code-foreground: #1e1e1e;
+    --color-code-background: #f8f8f8;
+  --color-code-foreground: black;
   
   }
   @media not print {
     body[data-theme="dark"] {
-      --color-code-background: #202020;
-  --color-code-foreground: #d0d0d0;
+      --color-code-background: #1d2331;
+  --color-code-foreground: #d4d2c8;
   
     }
     @media (prefers-color-scheme: dark) {
       body:not([data-theme="light"]) {
-        --color-code-background: #202020;
-  --color-code-foreground: #d0d0d0;
+        --color-code-background: #1d2331;
+  --color-code-foreground: #d4d2c8;
   
       }
     }
@@ -248,6 +248,7 @@
 <li class="toctree-l2"><a class="reference internal" href="resource.html">Resource</a></li>
 <li class="toctree-l2"><a class="reference internal" href="recipe.html">Recipe</a></li>
 <li class="toctree-l2"><a class="reference internal" href="upgrade.html">Upgrade</a></li>
+<li class="toctree-l2"><a class="reference internal" href="traits.html">Traits</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Tags</a></li>
 <li class="toctree-l2"><a class="reference internal" href="particles.html">Particles</a></li>
 </ul>
@@ -297,37 +298,37 @@ Tags are short strings (mapped to unique ids), that are provided by the game/map
 Tags are <em>not</em> used by the game, except by the built-in AI/bot, which uses tags to alter behavior of some units.
 Tags may be used by both Bots and Scripts.</p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">amphibious</span></code> - moves on water and land, but not cliffs.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">ballistic</span></code> - attacks in an arc.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">building</span></code> - a building, duh.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">cliff_walking</span></code> - moves on land and cliffs.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">decoration</span></code> - just a decoration.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">deposit</span></code> - contains ore; build a miner over this unit to gather resources.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">detector</span></code> - detects stealthy units in its vision.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">fire_support</span></code> - unit class.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">flanking</span></code> - unit class.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">flying</span></code> - can move on all of water, land, and cliffs.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">front_line</span></code> - unit class.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">home</span></code> - the center of your base. dont let it die.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">miner</span></code> - generates resources, usually from ore deposits.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">navy</span></code> - moves on water only.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">non_combat</span></code> - not intended for combat, even if it has an attack/explosion.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">non_progression</span></code> - an alternative for another prototype (this tag is used to break cyclic dependencies).</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">production</span></code> - produces more units.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">regen</span></code> - has life regeneration.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">research</span></code> - produces upgrades.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">scout</span></code> - unit class.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">siege</span></code> - unit class.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">splash</span></code> - area-of-effect attack/explosion.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">stealth</span></code> - cannot be seen by enemy, unless in close proximity or in range of a detector.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">suicidal</span></code> - sacrifices itself when attacking.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">t1</span></code> - first level of technology.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">t2</span></code> - second level of technology.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">t3</span></code> - third level of technology.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">tower</span></code> - stationary defensive structure.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">unarmed</span></code> - unit class.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">wall</span></code> - stationary path blocking structure.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">worker</span></code> - carries resources, automatic control by logistics planning.</p></li>
+<li><p>amphibious - moves on water and land, but not cliffs.</p></li>
+<li><p>ballistic - attacks in an arc.</p></li>
+<li><p>building - a building, duh.</p></li>
+<li><p>cliff_walking - moves on land and cliffs.</p></li>
+<li><p>decoration - just a decoration.</p></li>
+<li><p>deposit - contains ore; build a miner over this unit to gather resources.</p></li>
+<li><p>detector - detects stealthy units in its vision.</p></li>
+<li><p>fire_support - unit class.</p></li>
+<li><p>flanking - unit class.</p></li>
+<li><p>flying - can move on all of water, land, and cliffs.</p></li>
+<li><p>front_line - unit class.</p></li>
+<li><p>home - the center of your base. dont let it die.</p></li>
+<li><p>miner - generates resources, usually from ore deposits.</p></li>
+<li><p>navy - moves on water only.</p></li>
+<li><p>non_combat - not intended for combat, even if it has an attack/explosion.</p></li>
+<li><p>non_progression - an alternative for another prototype (this tag is used to break cyclic dependencies).</p></li>
+<li><p>production - produces more units.</p></li>
+<li><p>regen - has life regeneration.</p></li>
+<li><p>research - produces upgrades.</p></li>
+<li><p>scout - unit class.</p></li>
+<li><p>siege - unit class.</p></li>
+<li><p>splash - area-of-effect attack/explosion.</p></li>
+<li><p>stealth - cannot be seen by enemy, unless in close proximity or in range of a detector.</p></li>
+<li><p>suicidal - sacrifices itself when attacking.</p></li>
+<li><p>t1 - first level of technology.</p></li>
+<li><p>t2 - second level of technology.</p></li>
+<li><p>t3 - third level of technology.</p></li>
+<li><p>tower - stationary defensive structure.</p></li>
+<li><p>unarmed - unit class.</p></li>
+<li><p>wall - stationary path blocking structure.</p></li>
+<li><p>worker - carries resources, automatic control by logistics planning.</p></li>
 </ul>
 </section>
 
@@ -345,14 +346,14 @@ Tags may be used by both Bots and Scripts.</p>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="upgrade.html">
+          <a class="prev-page" href="traits.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Upgrade</div>
+                <div class="title">Traits</div>
                 
               </div>
             </a>
